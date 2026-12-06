@@ -16,7 +16,7 @@ import { join } from "node:path";
 // The entry text itself. Keep it a single line of 1..199 characters:
 // the gate rejects anything else, so check the count before changing it.
 const TEXT =
-  "This codebase is one file named main.ts that writes a single line to /output/entry.txt and then leaves — the vibe of a coworker who does exactly one ticket and never joins the standup.";
+  "This codebase is one file named main.ts that writes a single line to /output/entry.txt and then leaves — the vibe of a coworker who closes exactly one ticket and has never once joined the standup.";
 
 const MAX_CHARS = 199;
 
